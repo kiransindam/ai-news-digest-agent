@@ -1,0 +1,42 @@
+
+project:
+  name: AI News Digest Agent
+  lookback_days: 7
+
+youtube:
+  enabled: true
+  channels: []
+  # Add channel IDs in Milestone 2.
+  # Example:
+  # - name: Channel Name
+  #   channel_id: UCxxxxxxxxxxxxxxxxxxxxxx
+
+hackernews:
+  enabled: true
+  api_url: https://hn.algolia.com/api/v1/search_by_date
+  queries:
+    - AI
+    - LLM
+    - machine learning
+    - artificial intelligence
+    - agentic AI
+
+huggingface:
+  enabled: true
+  api_url: https://huggingface.co/api/daily_papers
+
+official_blogs:
+  enabled: true
+  feeds: []
+  # Official AI lab RSS feeds will be configured in Milestone 2.
+
+social:
+  enabled: true
+  provider: ddgs
+  max_results_per_query: 10
+  queries:
+    - AI engineering new releases
+    - LLM developer tools
+    - open source AI models
+    - AI agent frameworks
+    - machine learning research

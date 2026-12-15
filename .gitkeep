@@ -1,0 +1,5 @@
+New-Item data\.gitkeep -ItemType File
+New-Item prompts\.gitkeep -ItemType File
+New-Item reports\.gitkeep -ItemType File
+New-Item templates\.gitkeep -ItemType File
+New-Item .github\workflows\.gitkeep -ItemType File
